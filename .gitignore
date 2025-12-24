@@ -2,3 +2,5 @@
 /vendor
 uploads/
 node_modules/
+*.sql
+.DS_store
